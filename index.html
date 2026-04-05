@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edward Gyasi Anokye — DPO · Frontend · IT Executive</title>
+  <meta name="description" content="Certified Data Protection Officer, Administrative Executive & Frontend Developer based in Accra, Ghana." />
+  <meta property="og:title"       content="Edward Gyasi Anokye — Portfolio" />
+  <meta property="og:description" content="Certified DPO, Frontend Developer & IT Professional. Data Drives Decisions. Protection is the Foundation." />
+  <meta property="og:type"        content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">EGA</span>
+      <span>The Portfolio</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-item">Home</a></li>
+      <li><a href="#about" class="nav-item">About</a></li>
+      <li><a href="#skills" class="nav-item">Skills</a></li>
+      <li><a href="#experience" class="nav-item">Experience</a></li>
+      <li><a href="#services" class="nav-item">Services</a></li>
+      <li><a href="#portfolio" class="nav-item">Portfolio</a></li>
+      <li><a href="#education" class="nav-item">Education</a></li>
+      <li><a href="#contact" class="nav-item">Contact</a></li>
+    </ul>
+
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle color mode">🌙</button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Overlay -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <ul>
+    <li><a href="#home" class="mobile-nav-item">Home</a></li>
+    <li><a href="#about" class="mobile-nav-item">About</a></li>
+    <li><a href="#skills" class="mobile-nav-item">Skills</a></li>
+    <li><a href="#experience" class="mobile-nav-item">Experience</a></li>
+    <li><a href="#services" class="mobile-nav-item">Services</a></li>
+    <li><a href="#portfolio" class="mobile-nav-item">Portfolio</a></li>
+    <li><a href="#education" class="mobile-nav-item">Education</a></li>
+    <li><a href="#contact" class="mobile-nav-item">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════ HERO ═════════════════════════════════ -->
+<section id="home" class="hero">
+  <div class="hero-blob" aria-hidden="true">
+    <svg viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="blobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%"   stop-color="#00C8E0" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#0099bb" stop-opacity="0.7"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#blobGrad)" d="M720,100 Q860,0 900,150 L900,900 L500,900 Q380,800 320,680 Q260,560 300,420 Q340,280 460,220 Q580,160 720,100Z"/>
+    </svg>
+  </div>
+
+  <div class="container hero-grid">
+    <!-- Left -->
+    <div class="hero-left">
+      <p class="hero-label animate-up" style="--d:0s">Data Protection · Frontend · IT Executive</p>
+      <h1 class="hero-title animate-up" style="--d:.1s">
+        EDWARD<br><span class="cyan">GYASI</span><br>ANOKYE
+      </h1>
+      <p class="hero-tagline animate-up" style="--d:.2s">
+        DATA DRIVES DECISIONS.<br>
+        PROTECTION IS THE <strong>FOUNDATION.</strong>
+      </p>
+      <p class="hero-sub animate-up" style="--d:.25s">
+        Certified DPO &bull; Administrative Executive &bull; Frontend Developer<br>
+        Based in Accra, Ghana 🇬🇭
+      </p>
+      <div class="hero-btns animate-up" style="--d:.3s">
+        <a href="#contact" class="btn btn-amber">Contact Me</a>
+        <a href="#portfolio" class="btn btn-outline">View Portfolio &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="hero-right">
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar">
+          <img class="hero-image" src="image/Edward%20Gyasi%20Anokye%20passport.png" alt="Edward Gyasi Anokye">
+        </div>
+        
+        <div class="orbit-item orbit-1">
+          <div class="floating-badge badge-dpo glass-card">
+            <span class="dot dot-green"></span> DPO Certified
+          </div>
+        </div>
+        
+        <div class="orbit-item orbit-2">
+          <div class="floating-badge badge-html glass-card">
+            <span class="dot dot-green2"></span> HTML/CSS/JS
+          </div>
+        </div>
+        
+        <div class="orbit-item orbit-3">
+          <div class="floating-badge badge-aws glass-card">
+            <span class="dot dot-amber"></span> AWS Cloud
+          </div>
+        </div>
+      </div>
+      <div class="know-me-panel glass-card">
+        <h4>Know Me More</h4>
+        <p>Hi, I'm Edward Gyasi Anokye. I'm a certified DPO and IT professional with experience in frontend development, compliance, and climate governance.</p>
+        <a href="#about">About Me &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ ABOUT ════════════════════════════════ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-avatar">
+          <img src="image/Edward%20Gyasi%20Anokye%20passport.png" alt="Edward Gyasi Anokye">
+        </div>
+        <div class="about-accent"></div>
+      </div>
+      <div class="reveal">
+        <p class="section-label">Who I Am</p>
+        <h2 class="section-title">About <span class="cyan">Me</span></h2>
+        <p class="body-text">
+          I'm a versatile professional with expertise spanning data protection compliance, administrative operations, and frontend web development. Trained through ALX Africa (Virtual Assistance) and AmaliTech Ghana (AWS Cloud Practitioner Re/Start), I bring a cross-disciplinary approach to solving real-world challenges.
+        </p>
+        <p class="body-text" style="margin-top:14px;margin-bottom:28px">
+          From drafting compliance policies at the Data Protection Commission of Ghana to building responsive UIs at Npontu Technologies, I build things that are <span class="cyan">compliant, purposeful, and built to last.</span>
+        </p>
+        <a href="assets/cv/edward-gyasi-cv.pdf" class="btn btn-outline" download>&#8595; Download CV</a>
+        <div class="stat-grid">
+          <div class="stat-card glass-card"><div class="stat-val">2+</div><div class="stat-label">Years Experience</div></div>
+          <div class="stat-card glass-card"><div class="stat-val">3+</div><div class="stat-label">Industries Served</div></div>
+          <div class="stat-card glass-card"><div class="stat-val">ALX</div><div class="stat-label">Africa Trained</div></div>
+          <div class="stat-card glass-card"><div class="stat-val">AWS</div><div class="stat-label">Cloud Practitioner</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ SKILLS ═══════════════════════════════ -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Expertise</p>
+      <h2 class="section-title">What I <span class="cyan">Work With</span></h2>
+      <p class="section-subtitle">A blend of compliance mastery, technical capability, and operational excellence.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card glass-card reveal">
+        <h3>
+          <span class="skill-icon skill-icon--cyan">🛡</span>
+          Business & Compliance
+        </h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Data Protection & Privacy</span>
+          <span class="skill-tag">ROPA Maintenance</span>
+          <span class="skill-tag">DSAR Handling</span>
+          <span class="skill-tag">Compliance Documentation</span>
+          <span class="skill-tag">Staff Training</span>
+          <span class="skill-tag">Monitoring & Evaluation</span>
+          <span class="skill-tag">Data Management</span>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <h3>
+          <span class="skill-icon skill-icon--amber">⚡</span>
+          Technology & Tools
+        </h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Vue.js</span>
+          <span class="skill-tag">HTML & CSS</span>
+          <span class="skill-tag">Responsive Testing</span>
+          <span class="skill-tag">AWS S3/EC2/IAM</span>
+          <span class="skill-tag">Canva</span>
+          <span class="skill-tag">MS Office</span>
+          <span class="skill-tag">Google Workspace</span>
+          <span class="skill-tag">Slack</span>
+          <span class="skill-tag">Airtable</span>
+          <span class="skill-tag">Knime</span>
+          <span class="skill-tag">Cursor</span>
+          <span class="skill-tag">Windsurf</span>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <h3>
+          <span class="skill-icon skill-icon--cyan">🗂</span>
+          Administration & Operations
+        </h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Scheduling & Coordination</span>
+          <span class="skill-tag">Virtual Assistance</span>
+          <span class="skill-tag">Filing Systems</span>
+          <span class="skill-tag">IT Troubleshooting</span>
+          <span class="skill-tag">Workflow Management</span>
+          <span class="skill-tag">Report Writing</span>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <h3>
+          <span class="skill-icon skill-icon--amber">🌱</span>
+          Soft Skills & Leadership
+        </h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Climate Governance</span>
+          <span class="skill-tag">Youth Leadership</span>
+          <span class="skill-tag">Research & Analysis</span>
+          <span class="skill-tag">Communication</span>
+          <span class="skill-tag">Cross-team Collaboration</span>
+          <span class="skill-tag">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proficiency" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Core Proficiency Levels</p>
+      <h2 class="section-title">A <span class="cyan">Skill Pulse</span> Overview</h2>
+      <p class="section-subtitle">Animated progress bars that highlight your strongest capabilities with a floating, modern feel.</p>
+    </div>
+    <div class="proficiency-grid">
+      <div class="proficiency-card glass-card reveal floating-card">
+        <div class="proficiency-title">
+          <span>SQL & Database Querying</span>
+          <span>78%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="--w: 78%; background: linear-gradient(90deg, #00f0ff 0%, #5e99ff 100%);"></div>
+        </div>
+      </div>
+      <div class="proficiency-card glass-card reveal floating-card">
+        <div class="proficiency-title">
+          <span>Power BI & Data Visualisation</span>
+          <span>70%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="--w: 70%; background: linear-gradient(90deg, #34d399 0%, #f59e0b 100%);"></div>
+        </div>
+      </div>
+      <div class="proficiency-card glass-card reveal floating-card">
+        <div class="proficiency-title">
+          <span>AWS Cloud Services</span>
+          <span>55%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="--w: 55%; background: linear-gradient(90deg, #60a5fa 0%, #c084fc 100%);"></div>
+        </div>
+      </div>
+      <div class="proficiency-card glass-card reveal floating-card">
+        <div class="proficiency-title">
+          <span>HTML, CSS & JavaScript</span>
+          <span>72%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="--w: 72%; background: linear-gradient(90deg, #f97316 0%, #ef4444 100%);"></div>
+        </div>
+      </div>
+      <div class="proficiency-card glass-card reveal floating-card">
+        <div class="proficiency-title">
+          <span>Python & Data Science Libraries</span>
+          <span>45%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="--w: 45%; background: linear-gradient(90deg, #a78bfa 0%, #f472b6 100%);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ EXPERIENCE ═══════════════════════════ -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="section-label reveal">Career Path</p>
+    <h2 class="section-title reveal">My <span class="cyan">Journey</span></h2>
+    <p class="section-subtitle reveal">A timeline of roles, learning, and impact across tech, compliance, and governance.</p>
+
+    <div class="timeline">
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="t-spacer"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Dec 2025 – Mar 2026</div>
+          <h3>Frontend Web / Intelligence Systems Intern</h3>
+          <div class="t-org">Npontu Technologies Ltd</div>
+          <ul>
+            <li>Built responsive UIs with HTML/CSS and component patterns</li>
+            <li>Conducted manual QA testing and bug documentation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Oct 2025 – Jan 2026</div>
+          <h3>Legal & Compliance Lead (Intern)</h3>
+          <div class="t-org">Ideation Axis Group</div>
+          <ul>
+            <li>Drafted compliance policy documentation</li>
+            <li>Supported DSAR processes and internal data audits</li>
+          </ul>
+        </div>
+        <div class="t-spacer"></div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="t-spacer"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Sep 2025</div>
+          <h3>Monitoring & Evaluation Assistant</h3>
+          <div class="t-org">LCOY Ghana</div>
+          <ul>
+            <li>Tracked programme outcomes and prepared evaluation reports</li>
+            <li>Supported climate conference logistics</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">May – Aug 2025</div>
+          <h3>AWS Cloud Practitioner (Re/Start)</h3>
+          <div class="t-org">AmaliTech Ghana</div>
+          <ul>
+            <li>Completed AWS Re/Start covering S3, EC2, IAM</li>
+            <li>Achieved Cloud Practitioner certification readiness</li>
+          </ul>
+        </div>
+        <div class="t-spacer"></div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="t-spacer"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Jan 2022 – Dec 2025</div>
+          <h3>Council Member</h3>
+          <div class="t-org">Youth Climate Council Ghana</div>
+          <ul>
+            <li>Represented youth voice in climate policy forums</li>
+            <li>Coordinated engagement campaigns and research activities</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Dec 2023 – Oct 2024</div>
+          <h3>Administrative Assistant / IT Support</h3>
+          <div class="t-org">Information Governance Solutions</div>
+          <ul>
+            <li>Managed scheduling, filing, and IT troubleshooting</li>
+            <li>Supported data governance compliance workflows</li>
+          </ul>
+        </div>
+        <div class="t-spacer"></div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="t-spacer"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Nov – Dec 2023</div>
+          <h3>Admin Assistant / Compliance Support</h3>
+          <div class="t-org">Data Protection Commission, Ghana</div>
+          <ul>
+            <li>Assisted with ROPA maintenance and DSAR responses</li>
+            <li>Supported staff compliance training initiatives</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="t-card glass-card">
+          <div class="t-date">Jan 2022 – Feb 2024</div>
+          <h3>Data Analyst Intern</h3>
+          <div class="t-org">Afos Foundation (DigiCap GH)</div>
+          <ul>
+            <li>Analysed datasets using Knime and Excel</li>
+            <li>Produced visual reports and insight summaries</li>
+          </ul>
+        </div>
+        <div class="t-spacer"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ SERVICES ═════════════════════════════ -->
+<section id="services" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Offerings</p>
+      <h2 class="section-title">What I <span class="cyan">Offer</span></h2>
+      <p class="section-subtitle">Professional services tailored to meet your compliance, technical, and operational needs.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card glass-card reveal">
+        <div class="service-icon-wrap service-icon--cyan">🛡</div>
+        <h3>Data Protection & Compliance</h3>
+        <p>DSAR handling, ROPA maintenance, compliance policy drafting, and staff training aligned with Ghana's Data Protection Commission standards.</p>
+        <a href="#contact" class="svc-link">Read More &rsaquo;</a>
+      </div>
+      <div class="service-card glass-card reveal">
+        <div class="service-icon-wrap service-icon--amber">⚙️</div>
+        <h3>Administrative & IT Support</h3>
+        <p>Scheduling, workflow coordination, IT troubleshooting, filing systems, and virtual assistance to keep your operations running smoothly.</p>
+        <a href="#contact" class="svc-link">Read More &rsaquo;</a>
+      </div>
+      <div class="service-card glass-card reveal">
+        <div class="service-icon-wrap service-icon--cyan">💻</div>
+        <h3>Frontend Web Development</h3>
+        <p>Responsive UI development using HTML, CSS, and JavaScript, cross-browser testing, manual QA, and bug documentation for pixel-perfect results.</p>
+        <a href="#contact" class="svc-link">Read More &rsaquo;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ PORTFOLIO ════════════════════════════ -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <p class="section-label reveal">Work</p>
+    <h2 class="section-title reveal">My <span class="cyan">Projects</span></h2>
+    <p class="section-subtitle reveal">Selected work from internships, personal projects, and open-source contributions.</p>
+
+    <div class="portfolio-grid">
+      <div class="project-card glass-card reveal">
+        <div class="project-thumb">🌐</div>
+        <div class="project-body">
+          <h3>Responsive Web Application</h3>
+          <p>Built during Npontu Technologies internship. Mobile-first UI with cross-browser compatibility and clean, maintainable code.</p>
+          <div class="project-tags">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">QA</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MrAnokye0" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass-card reveal">
+        <div class="project-thumb">🛡</div>
+        <div class="project-body">
+          <h3>Compliance Documentation Toolkit</h3>
+          <p>Structured ROPA templates, DSAR response guides, and data protection policy frameworks aligned with Ghana DPC standards.</p>
+          <div class="project-tags">
+            <span class="pill">Compliance</span>
+            <span class="pill">DPC Ghana</span>
+            <span class="pill">Documentation</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MrAnokye0" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass-card reveal">
+        <div class="project-thumb">📊</div>
+        <div class="project-body">
+          <h3>Data Analysis Project</h3>
+          <p>Dataset analysis and visual reporting using Knime and Airtable during the DigiCap GH programme at Afos Foundation.</p>
+          <div class="project-tags">
+            <span class="pill">Knime</span>
+            <span class="pill">Airtable</span>
+            <span class="pill">Excel</span>
+            <span class="pill">Analytics</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MrAnokye0" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="github-cta reveal">
+      <p>Explore more repositories and contributions</p>
+      <a href="https://github.com/MrAnokye0" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">
+        &#8962; github.com/MrAnokye0 &rarr;
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ EDUCATION ════════════════════════════ -->
+<section id="education" class="section section-alt">
+  <div class="container">
+    <p class="section-label reveal">Academic</p>
+    <h2 class="section-title reveal">Education</h2>
+    <p class="section-subtitle reveal">Formal training in Information Systems and Computer Science from Ghana's leading technical institutions.</p>
+
+    <div class="edu-grid">
+      <div class="edu-card glass-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <h3>BSc Information Systems</h3>
+          <div class="edu-inst">Ghana Communication Technology University</div>
+          <span class="pill pill--amber">In Progress</span>
+        </div>
+      </div>
+      <div class="edu-card glass-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <h3>HND Computer Science</h3>
+          <div class="edu-inst">Accra Technical University</div>
+          <span class="pill pill--cyan">Completed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ CONTACT ══════════════════════════════ -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="section-label reveal">Reach Out</p>
+    <h2 class="section-title reveal">Get In <span class="cyan">Touch</span></h2>
+    <p class="section-subtitle reveal">Open to freelance projects, full-time roles, and collaboration. Let's build something together.</p>
+
+    <div class="contact-grid">
+      <!-- Info -->
+      <div class="reveal">
+        <div class="contact-info-item">
+          <div class="contact-icon">&#128205;</div>
+          <div><h4>Location</h4><p>Tuba, Kasoa, Accra — Ghana</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">&#128222;</div>
+          <div><h4>Phone</h4><p><a href="tel:+233 55 650 8957">+233 55 650 8957</a></p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">&#9993;</div>
+          <div><h4>Email</h4><p><a href="mailto:anokyegyasiedward@gmail.com">anokyegyasiedward@gmail.com</a></p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">&#8962;</div>
+          <div><h4>GitHub</h4><p><a href="https://github.com/MrAnokye0" target="_blank" rel="noopener">github.com/MrAnokye0</a></p></div>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/MrAnokye0" target="_blank" rel="noopener" class="social-link" title="GitHub">&#8962;</a>
+          <a href="mailto:anokyegyasiedward@gmail.com" class="social-link" title="Email">&#9993;</a>
+          <a href="https://www.linkedin.com/in/edward-gyasi-anokye-94753a220" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+              <path d="M100.28 448H7.4V148.9h92.88zm-46.44-341a53.79 53.79 0 1 1 53.79-53.79A53.79 53.79 0 0 1 53.84 107zM447.9 448h-92.89V302.4c0-34.7-12.42-58.4-43.55-58.4-23.76 0-37.93 16-44.15 31.4-2.28 5.6-2.84 13.4-2.84 21.2V448h-92.86s1.25-262.7 0-289.1h92.86v40.9c0 0 .18-.3.44-.7.63-1h.63v-1c12.35-19 34.45-46.1 83.82-46.1 61.27 0 107.18 40 107.18 125.9V448z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form (Simplified for Static HTML, maybe needs a Formspree action in the future) -->
+      <div class="reveal">
+        <form class="contact-form" method="POST" action="https://formspree.io/f/mjgppzjv" novalidate id="contactForm">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Full Name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="_subject" placeholder="Project inquiry, collaboration..." />
+          </div>
+          <div class="form-field">
+            <label for="message">Message <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or role..." required></textarea>
+          </div>
+          <div id="js-msg" class="toast" style="display:none"></div>
+          <button type="submit" class="btn btn-cyan btn-full" id="submitBtn">
+            Send Message &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+<footer>
+  <div class="container footer-inner">
+    <p>&copy; 2026 Edward Gyasi Anokye. All rights reserved.</p>
+    <div class="social-row">
+      <a href="https://github.com/MrAnokye0" target="_blank" rel="noopener" class="social-link" title="GitHub">&#8962;</a>
+      <a href="mailto:anokyegyasiedward@gmail.com" class="social-link" title="Email">&#9993;</a>
+      <a href="https://www.linkedin.com/in/edward-gyasi-anokye-94753a220" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+          <path d="M100.28 448H7.4V148.9h92.88zm-46.44-341a53.79 53.79 0 1 1 53.79-53.79A53.79 53.79 0 0 1 53.84 107zM447.9 448h-92.89V302.4c0-34.7-12.42-58.4-43.55-58.4-23.76 0-37.93 16-44.15 31.4-2.28 5.6-2.84 13.4-2.84 21.2V448h-92.86s1.25-262.7 0-289.1h92.86v40.9c0 0 .18-.3.44-.7.63-1h.63v-1c12.35-19 34.45-46.1 83.82-46.1 61.27 0 107.18 40 107.18 125.9V448z"/>
+        </svg>
+      </a>
+    </div>
+    <button class="back-top" id="backTop" title="Back to top">&#8593;</button>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
